@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://anilala.github.io/ayyappa-mitra/sitemap.xml
